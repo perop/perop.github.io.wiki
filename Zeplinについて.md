@@ -1,6 +1,6 @@
 Zeplinとは?
 
-
+![](https://www.dropbox.com/s/i51hpk6wutk55qc/Screen%20Shot%202015-05-17%20at%207.37.13%20PM.png?dl=0)
 Zeplinの機能
 
 
